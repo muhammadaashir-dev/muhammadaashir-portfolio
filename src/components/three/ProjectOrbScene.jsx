@@ -74,9 +74,9 @@ function CoreAssembly({ compact }) {
     canvas.height = size
     const context = canvas.getContext('2d')
     const gradient = context.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2)
-    gradient.addColorStop(0, 'rgba(224, 96, 16, 0.55)')
-    gradient.addColorStop(0.42, 'rgba(217, 84, 0, 0.18)')
-    gradient.addColorStop(1, 'rgba(217, 84, 0, 0)')
+    gradient.addColorStop(0, 'rgba(212, 88, 28, 0.5)')
+    gradient.addColorStop(0.42, 'rgba(194, 65, 12, 0.18)')
+    gradient.addColorStop(1, 'rgba(194, 65, 12, 0)')
     context.fillStyle = gradient
     context.fillRect(0, 0, size, size)
     const texture = new THREE.CanvasTexture(canvas)
@@ -121,7 +121,7 @@ function CoreAssembly({ compact }) {
         </mesh>
         <mesh scale={1.014}>
           <icosahedronGeometry args={[1.4, compact ? 1 : 2]} />
-          <meshBasicMaterial color="#d95400" wireframe transparent opacity={0.34} toneMapped={false} />
+          <meshBasicMaterial color="#c2410c" wireframe transparent opacity={0.34} toneMapped={false} />
         </mesh>
       </group>
 
@@ -129,7 +129,7 @@ function CoreAssembly({ compact }) {
         radius={1.82}
         tilt={[1.12, 0.18, 0]}
         speed={0.52}
-        color="#d95400"
+        color="#c2410c"
         opacity={0.6}
         dotSize={0.055}
       />
@@ -144,7 +144,7 @@ function CoreAssembly({ compact }) {
 
       <points ref={dustRef} geometry={dustGeometry}>
         <pointsMaterial
-          color="#f4b98c"
+          color="#e8a874"
           size={0.032}
           sizeAttenuation
           transparent
@@ -175,8 +175,8 @@ export default function ProjectOrbScene({ active = true }) {
     >
       <ambientLight intensity={0.9} />
       <directionalLight position={[3, 4, 5]} intensity={2.6} color="#ffffff" />
-      <directionalLight position={[-4, -1, 2]} intensity={0.8} color="#e8803f" />
-      <pointLight position={[-2.6, -1.6, 3]} intensity={28} distance={12} decay={2} color="#d95400" />
+      <directionalLight position={[-4, -1, 2]} intensity={0.8} color="#d4581c" />
+      <pointLight position={[-2.6, -1.6, 3]} intensity={28} distance={12} decay={2} color="#c2410c" />
       <CoreAssembly compact={compact} />
     </Canvas>
   )

@@ -43,7 +43,7 @@ const ORB_FRAGMENT = /* glsl */ `
     float specular = pow(max(dot(reflect(-lightDir, n), v), 0.0), 30.0);
 
     vec3 color = base + uGlow * (fresnel * 0.95 + diffuse * 0.22) * uBright;
-    color += vec3(1.0, 0.88, 0.76) * specular * 0.65 * uBright;
+    color += vec3(1.0, 0.94, 0.86) * specular * 0.65 * uBright;
 
     gl_FragColor = vec4(color, 1.0);
     #include <tonemapping_fragment>
@@ -64,8 +64,8 @@ export default function GlowOrb({
       uTime: { value: 0 },
       uBright: { value: bright },
       uDeep: { value: new THREE.Color('#120b06') },
-      uMid: { value: new THREE.Color('#7f3607') },
-      uGlow: { value: new THREE.Color('#d95400') },
+      uMid: { value: new THREE.Color('#8a2f10') },
+      uGlow: { value: new THREE.Color('#c2410c') },
     }),
     [bright],
   )
