@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#080808"/>
+  <g stroke="#FF6A00" stroke-opacity=".12">
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+    <path d="M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/>
+  </g>
+  <circle cx="400" cy="250" r="96" fill="none" stroke="#FF6A00" stroke-opacity=".55" stroke-dasharray="6 8"/>
+  <text x="400" y="256" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="18" letter-spacing="4">PROJECT</text>
+</svg>
