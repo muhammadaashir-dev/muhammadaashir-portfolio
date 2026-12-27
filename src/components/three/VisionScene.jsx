@@ -47,7 +47,7 @@ function DotSphere({ count = 150, radius = 1.86 }) {
   return (
     <points ref={pointsRef} geometry={geometry}>
       <pointsMaterial
-        color="#d4581c"
+        color="#f2491f"
         size={0.036}
         sizeAttenuation
         transparent
@@ -88,8 +88,8 @@ function SynapseRing({ radius, tilt, speed, color, opacity, nodes = 2, offset = 
                 <sphereGeometry args={[0.07, 16, 16]} />
               )}
               <meshStandardMaterial
-                color={index % 2 === 0 ? '#b45309' : '#ffffff'}
-                emissive={index % 2 === 0 ? '#c2410c' : '#a3a3a3'}
+                color={index % 2 === 0 ? '#a81c00' : '#ffffff'}
+                emissive={index % 2 === 0 ? '#e62400' : '#a3a3a3'}
                 emissiveIntensity={1}
                 roughness={0.25}
                 metalness={0.4}
@@ -129,7 +129,7 @@ function Particles({ count = 55, radius = 3.2 }) {
   return (
     <points ref={pointsRef} geometry={geometry}>
       <pointsMaterial
-        color="#e8a874"
+        color="#f58e6e"
         size={0.034}
         sizeAttenuation
         transparent
@@ -164,7 +164,7 @@ function VisionContent() {
       <CameraRig />
       <ambientLight intensity={1.1} />
       <directionalLight position={[3, 4, 5]} intensity={2.6} color="#ffffff" />
-      <pointLight position={[-3, -2, 3]} intensity={28} distance={12} decay={2} color="#c2410c" />
+      <pointLight position={[-3, -2, 3]} intensity={28} distance={12} decay={2} color="#e62400" />
 
       <group scale={scale}>
         <Particles />
@@ -175,7 +175,7 @@ function VisionContent() {
             radius={2.16}
             tilt={[1.16, 0.24, 0.1]}
             speed={0.2}
-            color="#c2410c"
+            color="#e62400"
             opacity={0.65}
             nodes={2}
             offset={0.4}
@@ -193,7 +193,7 @@ function VisionContent() {
             radius={1.5}
             tilt={[0.35, 0.8, 0.9]}
             speed={0.16}
-            color="#c2410c"
+            color="#e62400"
             opacity={0.3}
             nodes={1}
             offset={1.6}
@@ -204,7 +204,7 @@ function VisionContent() {
 
         <mesh ref={wireRef}>
           <icosahedronGeometry args={[1.3, 1]} />
-          <meshBasicMaterial color="#b45309" wireframe transparent opacity={0.3} toneMapped={false} />
+          <meshBasicMaterial color="#a81c00" wireframe transparent opacity={0.3} toneMapped={false} />
         </mesh>
       </group>
     </>
