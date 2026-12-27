@@ -48,7 +48,7 @@ export default function Experience() {
                 <div className="career-ring career-ring--three" />
 
                 <div className="career-core">
-                  <span className="font-mono text-[0.46rem] uppercase tracking-[0.16em] text-orange-100/85">
+                  <span className="font-mono text-[0.46rem] uppercase tracking-[0.16em] text-brand-cream/90">
                     NX
                   </span>
                   <span className="mt-0.5 font-display text-lg font-bold leading-none tracking-[-0.04em] text-white">
@@ -105,7 +105,7 @@ export default function Experience() {
                           href={item.companyUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="group inline-flex items-center gap-1.5 text-sm font-semibold text-brand-orange transition-colors hover:text-orange-200"
+                          className="group inline-flex items-center gap-1.5 text-sm font-semibold text-brand-orange transition-colors hover:text-brand-ember"
                         >
                           {item.company}
                           <ArrowUpRight

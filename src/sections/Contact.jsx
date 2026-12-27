@@ -306,7 +306,7 @@ export default function Contact() {
                     <CheckCircle2
                       size={16}
                       strokeWidth={2}
-                      className="mt-0.5 shrink-0 text-orange-400"
+                      className="mt-0.5 shrink-0 text-brand-ember"
                       aria-hidden="true"
                     />
                     <span>

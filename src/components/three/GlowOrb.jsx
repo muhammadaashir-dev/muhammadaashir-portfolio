@@ -64,8 +64,8 @@ export default function GlowOrb({
       uTime: { value: 0 },
       uBright: { value: bright },
       uDeep: { value: new THREE.Color('#120b06') },
-      uMid: { value: new THREE.Color('#8f3d08') },
-      uGlow: { value: new THREE.Color('#ff6a00') },
+      uMid: { value: new THREE.Color('#7f3607') },
+      uGlow: { value: new THREE.Color('#d95400') },
     }),
     [bright],
   )
