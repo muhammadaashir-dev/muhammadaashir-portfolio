@@ -21,7 +21,7 @@ const ICONS = {
 
 const EMPTY_FORM = { name: '', email: '', subject: '', message: '' }
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
-
+const WEB3FORMS_ACCESS_KEY = 'APNI_ACCESS_KEY_YAHAN_PASTE_KARO'
 function validate(values) {
   const errors = {}
 
